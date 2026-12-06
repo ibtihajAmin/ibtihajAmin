@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ibtihajAmin
 - 👀 I’m interested in Technologies
-- 🌱 I’m currently learning Machine Learning, Image Processing
-- 📫 How to reach me ...
+- 🌱 I’m currently learning Geometrical Representation, Signal Processing
+
 
 <!---
 ibtihajAmin/ibtihajAmin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
